@@ -33,7 +33,7 @@
 
       <span class="eyebrow">Legal</span>
       <h1>Privacy Policy</h1>
-      <span class="updated">Last updated: May 6, 2026</span>
+      <span class="updated">Last updated: December 8, 2026</span>
 
       <p>Your privacy matters to us. This policy explains what data The Secret Place collects, how it is used, and what is never collected. We have built this app with a minimal data footprint by design.</p>
 
@@ -41,20 +41,23 @@
       <p>The Secret Place stores the following data <strong>locally on your device only</strong>, using Apple's UserDefaults (iOS) or Android's SharedPreferences (Android):</p>
       <ul>
         <li>Your first name (for personalized greetings)</li>
-        <li>Your selected meditation intention</li>
+        <li>Your selected meditation intention, and any intentions you write yourself</li>
         <li>Your favorite meditations</li>
         <li>Session completion history and total minutes</li>
         <li>Daily reminder time preference</li>
         <li>Daily insight refresh counts (to enforce the daily limit)</li>
         <li>Journal entries you write after sessions</li>
       </ul>
-      <p>None of this data is transmitted to our servers or any third party. It lives entirely on your device and is removed if you delete the app.</p>
+      <p>None of the data in this list is transmitted to our servers or any third party. It lives entirely on your device and is removed if you delete the app.</p>
+
+      <h2>Anonymous Listen Counts</h2>
+      <p>When you finish a meditation, the app adds one to that meditation's listen count in our database (Supabase). The only information sent is which meditation was finished and whether the app is running on iOS or Android. <strong>No name, account, device identifier, or advertising identifier is sent, and the count cannot be linked to you.</strong> We use these totals to show which meditations are listened to most and to decide what to record next.</p>
 
       <h2>Daily Insights (AI Feature)</h2>
-      <p>The app's "Learn" tab generates a daily spiritual insight using the Anthropic Claude AI model. When you request an insight, your selected meditation category and the current date are sent to a secure proxy server (Cloudflare Workers) which forwards the request to Anthropic. <strong>No personally identifiable information is sent.</strong> We do not log or store the category selections on our servers. Responses are cached locally on your device for the day.</p>
+      <p>The app's "Learn" tab generates a daily spiritual insight using the Anthropic Claude AI model. Everyone sees the same insight each day. To load it, the app sends the current date to a secure proxy server (Cloudflare Workers), which uses Anthropic to write that day's insight. Older versions of the app also sent your selected meditation category. <strong>No personally identifiable information is sent.</strong> The insight is cached locally on your device for the day.</p>
 
       <h2>Meditation Catalog</h2>
-      <p>The app fetches the meditation catalog (titles, descriptions, audio URLs) from Supabase, our backend database. This is a read-only request that does not transmit any personal information from your device. No account is required to browse or play meditations.</p>
+      <p>The app fetches the meditation catalog (titles, descriptions, audio URLs) and the listen totals from Supabase, our backend database. These requests do not transmit any personal information from your device. No account is required to browse or play meditations.</p>
 
       <h2>Health Integration</h2>
       <p>If you enable health logging in Settings, completed meditation sessions are recorded as mindful minutes. On iOS, sessions are written to Apple Health via HealthKit. On Android, sessions are written to Health Connect. This data is governed entirely by the respective platform's health privacy framework. We do not access, read, or transmit any health data to our servers.</p>
@@ -63,7 +66,7 @@
       <p>We access Apple HealthKit (iOS) and Health Connect (Android) only to <strong>write</strong> mindfulness session data when you explicitly enable this feature. We never read health data, and we never share it with third parties.</p>
 
       <h2>Analytics and Tracking</h2>
-      <p><strong>We do not use any analytics, tracking SDKs, or advertising frameworks.</strong> There are no third-party trackers in this app. We do not collect crash reports through third-party services. Standard crash reporting through the Apple App Store or Google Play Store may apply per each platform's own privacy policy.</p>
+      <p><strong>We do not use any analytics SDKs, tracking SDKs, or advertising frameworks.</strong> There are no third-party trackers in this app, and we never track you across other apps or websites. The only usage information we receive is the anonymous listen count described above. We do not collect crash reports through third-party services. Standard crash reporting through the Apple App Store or Google Play Store may apply per each platform's own privacy policy.</p>
 
       <h2>Audio Files</h2>
       <p>Bundled audio files are stored locally in the app. Cloud-hosted audio files (uploaded weekly by our content team) are downloaded from Supabase Storage to your device cache when you play them. No personal data is transmitted during this download.</p>
@@ -72,7 +75,7 @@
       <p>The Secret Place is not directed at children under 13. We do not knowingly collect any personal information from children.</p>
 
       <h2>Data Retention</h2>
-      <p>All locally stored data is retained until you delete the app or reset your data in Settings. We do not retain any user data on our servers because we do not collect it.</p>
+      <p>All locally stored data is retained until you delete the app or reset your data in Settings. Anonymous listen counts are kept on our servers as running totals. Because they contain nothing that identifies you, there is no personal data for us to retain.</p>
 
       <h2>Changes to This Policy</h2>
       <p>We may update this privacy policy from time to time. Any changes will be posted on this page with an updated date. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
